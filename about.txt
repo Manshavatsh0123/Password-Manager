@@ -1,0 +1,12 @@
+Password Manager Program:
+
+Users :
+1. Dictionary
+2. Loops
+3. Conditional
+4. module:random
+5. file-handling
+
+website:passwords
+file read/write
+real world
